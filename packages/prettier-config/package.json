@@ -1,6 +1,9 @@
 {
   "name": "@mintlify/prettier-config",
   "version": "1.0.6",
+  "bugs": {
+    "url": "https://github.com/mintlify/config/issues"
+  },
   "description": "Mintlify shared prettier config",
   "author": "Mintlify, Inc.",
   "homepage": "https://mintlify.com/",
