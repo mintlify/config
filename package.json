@@ -10,5 +10,13 @@
     "publish:eslint-config-next": "npm publish --workspace @mintlify/eslint-config-next",
     "publish:prettier-config": "npm publish --workspace @mintlify/prettier-config",
     "publish:ts-config": "npm publish --workspace @mintlify/ts-config"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/owner/repo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
   }
 }
